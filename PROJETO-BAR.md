@@ -1,0 +1,1 @@
+Bem-Vindo ao projeto Puber. Ele será desenvolvido por Lucas Henrique da Silva e Gilberto Luis De Conto Junior. Seu objetivo sera suprir a necessidade de ter um rapido atendimento ao frequentar um bar, sendo que o usuario vai cadastrar seu pedido e quando chegar no bar tudo estará separado e o atendimento será mais rapido.
